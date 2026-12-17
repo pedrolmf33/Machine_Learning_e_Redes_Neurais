@@ -6,7 +6,7 @@ Resumo executivo do projeto desenvolvido em [`Projeto.ipynb`](Projeto.ipynb), ap
 
 ## 1. Base de Dados e Pré-processamento
 
-- **Origem e alvo:** Base pública *Give Me Some Credit* (`cs-training.csv`, Kaggle), com **150.000 registros** e **12 colunas**. A variável alvo é `SeriousDlqin2yrs` (renomeada para `inadimplente`), indicando atraso de 90 dias ou mais nos próximos 2 anos (`6,68%` inadimplentes na base bruta). A fonte original não especifica país ou moeda oficial.
+- **Origem e alvo:** Base pública *Give Me Some Credit* (`cs-training.csv`, Kaggle), com **150.000 registros** e **12 colunas**. A variável alvo é `SeriousDlqin2yrs` (renomeada para `inadimplente`), indicando atraso de 90 dias ou mais nos próximos 2 anos (`6,68%` inadimplentes na base bruta). A fonte original não especifica país ou moeda oficial, porém foi atribuído o dolar americado (U$) como padrão.
 - **Limpeza registrada:**
   - Remoção do identificador `id_cliente` (`Unnamed: 0`), revelando **609 duplicatas** que foram removidas (`149.391` registros).
   - Filtro de valores inválidos: `idade > 0` e remoção dos códigos de erro `96/98` (`< 90`) nas colunas de atraso, resultando em **149.165 clientes** e **10 atributos numéricos** (`6,62%` de inadimplência). Por serem todos numéricos, não foi necessário *one-hot encoding*.
